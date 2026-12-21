@@ -1,0 +1,13 @@
+{
+  "name": "bundlebench",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node tests/check.js"
+  },
+  "dependencies": {
+    "genlayer-js": "2.2.1",
+    "viem": "2.58.13"
+  },
+  "license": "MIT"
+}

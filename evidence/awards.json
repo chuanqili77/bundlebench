@@ -1,0 +1,233 @@
+[
+  {
+    "hash": "0xe1d7ce783d7dd51f162c9fd2a26daf95b6a57932d8d13f280f64d4ed6962a696",
+    "fn": "open_case",
+    "args": [
+      2,
+      "0xb848a7C31B4ea1F98234A0b537F361A2312C78D9",
+      "red bicycle|blue canoe"
+    ],
+    "status": "FINALIZED",
+    "execution": "SUCCESS",
+    "consensus": "MAJORITY_AGREE",
+    "from": "0x8E4aF82D3899a4E7020AD6097c1A6350Eef5C8c5",
+    "validators": 5,
+    "votes": {
+      "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+      "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+      "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
+      "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree",
+      "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+    },
+    "output": {},
+    "reason": {
+      "raw": "AAA=",
+      "status": "return",
+      "payload": {
+        "raw": [
+          0
+        ],
+        "readable": "null"
+      }
+    },
+    "state": {
+      "number": 2,
+      "owner": "0x8e4af82d3899a4e7020ad6097c1a6350eef5c8c5",
+      "partner": "0xb848a7c31b4ea1f98234a0b537f361a2312c78d9",
+      "spec": "red bicycle|blue canoe",
+      "events": [],
+      "closed": false,
+      "award": []
+    }
+  },
+  {
+    "hash": "0xced9709a70483cb33571e2126938493d4e629cd269059d5808673edad4344e10",
+    "fn": "clear",
+    "args": [
+      2,
+      0,
+      "10:red bike|12:blue canoe|20:red bicycle and blue canoe"
+    ],
+    "status": "FINALIZED",
+    "execution": "SUCCESS",
+    "consensus": "MAJORITY_AGREE",
+    "from": "0xb848a7C31B4ea1F98234A0b537F361A2312C78D9",
+    "validators": 5,
+    "votes": {
+      "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "idle",
+      "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+      "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+      "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+      "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle"
+    },
+    "output": {
+      "0": {
+        "raw": "AExbMSwgMiwgM10=",
+        "status": "return",
+        "payload": {
+          "raw": [
+            76,
+            91,
+            49,
+            44,
+            32,
+            50,
+            44,
+            32,
+            51,
+            93
+          ],
+          "readable": "\"[1, 2, 3]\""
+        }
+      }
+    },
+    "reason": {
+      "raw": "AAA=",
+      "status": "return",
+      "payload": {
+        "raw": [
+          0
+        ],
+        "readable": "null"
+      }
+    },
+    "state": {
+      "number": 2,
+      "owner": "0x8e4af82d3899a4e7020ad6097c1a6350eef5c8c5",
+      "partner": "0xb848a7c31b4ea1f98234a0b537f361a2312c78d9",
+      "spec": "red bicycle|blue canoe",
+      "events": [
+        {
+          "entry": "10:red bike|12:blue canoe|20:red bicycle and blue canoe",
+          "result": "AWARDED",
+          "total": 22,
+          "masks": [
+            1,
+            2,
+            3
+          ]
+        }
+      ],
+      "closed": true,
+      "award": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "hash": "0xbd477f83ff2b272e56bb9c43c23978074061227b466856ee563af88c73648ed8",
+    "fn": "open_case",
+    "args": [
+      3,
+      "0x3E1c1b4BB99aaA19cDC209681a63BB2f2ffF66e0",
+      "red bicycle|blue canoe"
+    ],
+    "status": "FINALIZED",
+    "execution": "SUCCESS",
+    "consensus": "MAJORITY_AGREE",
+    "from": "0x063DbE5A7466FF615F2b9Fcc28EC6F33807c0700",
+    "validators": 5,
+    "votes": {
+      "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+      "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree",
+      "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree",
+      "0xe358f855C96d8E7243836cf986eb037175B9467e": "idle",
+      "0xee46B9Dc4c860149B1d140840284e5374854e746": "idle"
+    },
+    "output": {},
+    "reason": {
+      "raw": "AAA=",
+      "status": "return",
+      "payload": {
+        "raw": [
+          0
+        ],
+        "readable": "null"
+      }
+    },
+    "state": {
+      "number": 3,
+      "owner": "0x063dbe5a7466ff615f2b9fcc28ec6f33807c0700",
+      "partner": "0x3e1c1b4bb99aaa19cdc209681a63bb2f2fff66e0",
+      "spec": "red bicycle|blue canoe",
+      "events": [],
+      "closed": false,
+      "award": []
+    }
+  },
+  {
+    "hash": "0x2eb500b34b9c8e24084ed888c4706a92f2e256b7dae2d08a01d49125f81d6021",
+    "fn": "clear",
+    "args": [
+      3,
+      0,
+      "10:red bicycle|12:blue canoe|25:blue canoe and red bicycle"
+    ],
+    "status": "FINALIZED",
+    "execution": "SUCCESS",
+    "consensus": "MAJORITY_AGREE",
+    "from": "0x3E1c1b4BB99aaA19cDC209681a63BB2f2ffF66e0",
+    "validators": 5,
+    "votes": {
+      "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "idle",
+      "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+      "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+      "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+      "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle"
+    },
+    "output": {
+      "0": {
+        "raw": "AExbMSwgMiwgM10=",
+        "status": "return",
+        "payload": {
+          "raw": [
+            76,
+            91,
+            49,
+            44,
+            32,
+            50,
+            44,
+            32,
+            51,
+            93
+          ],
+          "readable": "\"[1, 2, 3]\""
+        }
+      }
+    },
+    "reason": {
+      "raw": "AAA=",
+      "status": "return",
+      "payload": {
+        "raw": [
+          0
+        ],
+        "readable": "null"
+      }
+    },
+    "state": {
+      "number": 3,
+      "owner": "0x063dbe5a7466ff615f2b9fcc28ec6f33807c0700",
+      "partner": "0x3e1c1b4bb99aaa19cdc209681a63bb2f2fff66e0",
+      "spec": "red bicycle|blue canoe",
+      "events": [
+        {
+          "entry": "10:red bicycle|12:blue canoe|25:blue canoe and red bicycle",
+          "result": "AWARDED",
+          "total": 25,
+          "masks": [
+            1,
+            2,
+            3
+          ]
+        }
+      ],
+      "closed": true,
+      "award": [
+        3
+      ]
+    }
+  }
+]
